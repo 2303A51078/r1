@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment Booking</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f7fa; padding: 20px; }
+    h2 { text-align: center; }
+    form { max-width: 400px; margin: auto; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    input, select, button { width: 100%; padding: 10px; margin: 10px 0; border-radius: 8px; border: 1px solid #ccc; }
+    button { background: #28a745; color: white; border: none; cursor: pointer; }
+    button:hover { background: #218838; }
+    nav { text-align: center; margin-bottom: 20px; }
+    nav a { margin: 0 10px; text-decoration: none; color: #007BFF; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="doctor-dashboard.html">Dashboard</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="patient-login.html">Logout</a>
+  </nav>
+
+  <h2>Book an Appointment</h2>
+  <form>
+    <input type="text" placeholder="Patient Name" required>
+    <input type="date" required>
+    <input type="time" required>
+    <select>
+      <option>General Checkup</option>
+      <option>Dental</option>
+      <option>Eye Specialist</option>
+    </select>
+    <button type="submit">Book Appointment</button>
+  </form>
+</body>
+</html>
